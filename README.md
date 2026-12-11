@@ -31,13 +31,6 @@
 | [**Intrusion Detection with AE-WGAN + XAI**](https://github.com/sureshkumar968/intrusion-detection-system-) | Autoencoder + WGAN augmentation on CICIDS-2017; 99.7% binary and 99.1% 7-class accuracy; SHAP and LIME explanations | Python · TensorFlow · scikit-learn · SHAP · LIME |
 | **SUVIDHA Voice Kiosk** *(hackathon project)* | Offline-first voice AI kiosk for 8 government departments in 24 Indian languages | React · Node.js · SQLite · Supabase |
 
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sureshkumar968&show_icons=true&hide_border=true&title_color=085041&icon_color=1D9E75&text_color=444444&bg_color=00000000" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sureshkumar968&layout=compact&hide_border=true&title_color=085041&text_color=444444&bg_color=00000000" alt="Top languages" />
-</p>
-
 ### Currently
 
 - 🔭 Building a deployed LLM + React app
